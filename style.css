@@ -1,0 +1,155 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#111827;
+position:sticky;
+top:0;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:100px 10%;
+min-height:100vh;
+}
+
+.hero img{
+width:350px;
+height:350px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #38bdf8;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero h1 span{
+color:#38bdf8;
+}
+
+.btn{
+padding:12px 25px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:10px;
+}
+
+.btn2{
+padding:12px 25px;
+border:2px solid #38bdf8;
+color:white;
+text-decoration:none;
+border-radius:10px;
+/* margin-left:15px; */
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+font-size:40px;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill-grid div{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.project-card,
+.certificate-card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+margin-top:30px;
+
+display:inline-block;
+/* margin-top: 20px; */
+}
+
+#contact a{
+display:inline-block;
+margin-top:10px;
+margin-right:20px;
+color:#38bdf8;
+}
+
+
+/* Existing CSS code */
+
+/* About Cards */
+
+.about-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.certificate-card .btn{
+    display:block;
+    width:fit-content;
+    margin-top:20px;
+}
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+    margin-top:25px;
+}
